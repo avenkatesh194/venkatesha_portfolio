@@ -2,3 +2,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://avenkatesh.vercel.app/sitemap.xml
+
+User-agent: Google-adstxt
+Disallow:
+
+User-agent: Googlebot
+Disallow:
